@@ -1003,19 +1003,3 @@ Contributions are welcome. A sensible workflow is:
 2. Create a feature branch
 3. Add or update tests
 4. Submit a pull request
-
----
-
-## Author
-
-**Berke Pehlivan**  
-Econometrics MSc — University of Bonn  
-Data Analytics | SQL | Python | Power BI | Econometrics | Statistics
-
-* [![GitHub](https://img.shields.io/badge/GitHub-Berke%20Pehlivan-black?logo=github)](https://github.com/Berke-Pehli)
-* [![LinkedIn](https://img.shields.io/badge/LinkedIn-Berke%20Pehlivan-blue?logo=linkedin)](https://www.linkedin.com/in/berkepehlivan/)
-
-
-This project is part of my portfolio work in analytics, experimentation, SQL, Python, and Power BI.
-
-**Questions?** Open an issue on GitHub or contact the author directly.
